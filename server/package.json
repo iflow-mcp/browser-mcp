@@ -1,7 +1,7 @@
 {
-  "name": "@djyde/browser-mcp",
+  "name": "@iflow-mcp/browser-mcp",
   "version": "0.0.2",
-  "private": false,
+
   "publishConfig": {
     "access": "public"
   },
